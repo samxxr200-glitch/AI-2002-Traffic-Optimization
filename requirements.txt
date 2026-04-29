@@ -1,0 +1,17 @@
+# AI2002 — Intelligent Urban Traffic Flow Optimization
+# Requirements | Spring 2026 | NUCES Islamabad
+#
+# Install: pip install -r requirements.txt
+# Python:  >= 3.10
+
+# Web UI framework — multi-tab interface with sliders, gallery, image display
+gradio>=4.0
+
+# Grid visualization, path rendering, heatmaps, cost curve charts
+matplotlib>=3.7
+
+# Array operations, colormap normalization, grid data
+numpy>=1.24
+
+# In-memory PNG frame rendering and image buffer export
+Pillow>=10.0
